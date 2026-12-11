@@ -44,9 +44,9 @@ The prototype will use synthetic transaction records, simulated banking logs and
 
 ## Proposed Team Responsibilities
 
-- Rudra Mehta: Agent architecture, investigation workflow and rule engine.
-- Member 2: Synthetic data generation and simulated banking systems.
-- Member 3: User interface, testing, evaluation and response drafting.
+- **Rudra Mehta:** Agent architecture, investigation workflow and rule engine.
+- **Member 2:** Synthetic data generation and simulated banking systems.
+- **Member 3:** User interface, testing, evaluation and response drafting.
 
 ## Current Status
 
