@@ -8,9 +8,11 @@
 
 ## Team Members
 
-- Rudra Mehta
-- Member 2 — To be confirmed
-- Member 3 — To be confirmed
+Three-member team:
+
+- **Rudra Mehta** ([lastsonofkrypton123](https://github.com/lastsonofkrypton123))
+- **Member 2** — name and GitHub handle to be added
+- **Member 3** — name and GitHub handle to be added
 
 ## Problem Statement
 
@@ -36,7 +38,7 @@ A human bank officer will retain final decision-making authority. The agent will
 
 Our proposed solution combines multi-source investigation, root-cause analysis, regulatory rule checking and customer response drafting within a single workflow.
 
-Our initial competitor research suggests a potential gap in this combined workflow, subject to further verification.
+Our initial competitor research suggests a potential gap in this combined workflow. **This gap is unverified:** the Session 02 source verification found no evidence of a competing agentic UPI dispute product, but absence cannot be proved from web pages, so it remains subject to further verification.
 
 ## Data and Implementation
 
@@ -50,7 +52,19 @@ The prototype will use synthetic transaction records, simulated banking logs and
 
 ## Current Status
 
-The UPI Dispute Resolution Agent is provisionally selected. Final team agreement, competitor verification and regulatory research are pending.
+**Session 02 (11 December 2026):** ResolveUPI AI is our provisionally selected project for the three-member team.
+
+- Problem brief: [PROBLEM_BRIEF.md](PROBLEM_BRIEF.md) (the four faculty questions, customers, solution, feasibility, human oversight)
+- Research: [research/FINAL_VERIFIED_RESEARCH.md](research/FINAL_VERIFIED_RESEARCH.md) and [research/RESOLVEUPI_EVIDENCE_SUMMARY.md](research/RESOLVEUPI_EVIDENCE_SUMMARY.md)
+- Progress log: [LOG.md](LOG.md)
+
+**Verification status:** sources were checked by an automated process. Manual verification has started but is **not complete**; no individual source is recorded as manually confirmed yet.
+
+**Regulations:** rules cited in the research carry their dates, and none is presented as a current requirement unless confirmed. RBI's liability and compensation amendments take effect on 1 January 2027; NPCI circular details are secondary summaries until the scanned circulars are read.
+
+**Pricing:** the pilot (Rs 3 to 6 lakh) and annual licence (Rs 18 to 45 lakh) ranges in the problem brief are **unvalidated business hypotheses**.
+
+**Still open:** manual verification, interviews with target institutions, and confirming the two remaining team members' details.
 
 ---
 
@@ -65,7 +79,7 @@ This repository holds our team's work on applying agentic AI to finance.
 ## Team
 
 - [lastsonofkrypton123](https://github.com/lastsonofkrypton123)
-- *More teammates to be added*
+- Two more teammates to be added (three-member team)
 
 ## Getting started
 

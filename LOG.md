@@ -23,3 +23,26 @@
 - Keep human approval for any financial decision
 - Mark unverified competitor and regulatory claims instead of presenting them as fact
 - Plan for a three-member team (provisional)
+
+## Session 2 (11 December 2026)
+
+**Built:**
+- Source verification of the Session 02 research workbook (157 source groups, three agent ideas): URLs checked, claims compared to the source text, and quotes validated automatically. Result: 90 Verified, 30 Partially Verified, 5 Unsupported, 21 Requires Manual Review, 11 Inaccessible
+- Reports from that work: a final verified research report and a ResolveUPI AI evidence summary, now copied into `research/`
+- A manual verification checklist workbook (Excel) to split the remaining checks between teammates
+- `PROBLEM_BRIEF.md`: the four faculty questions, target customers, proposed solution, differentiation, technical feasibility and human oversight
+- README updated for the selected project and three-member team
+
+**Stuck on:**
+- Several official RBI and NPCI documents could not be read automatically (scanned PDFs, blocked downloads), so some rules rest on secondary summaries
+- Some draft or older rules had been presented as current in earlier research and had to be corrected or excluded
+- Separating verified evidence from vendor claims and our own assumptions
+
+**Decided:**
+- ResolveUPI AI is provisionally our project, for a three-member team
+- Manual verification has started but is not complete; no source is recorded as manually confirmed in the saved checklist workbook, so none is claimed as such
+- Rules are not presented as currently applicable without confirmation (the 2019 turnaround circular needs a currency check; the 2026 liability amendments take effect on 1 January 2027)
+- The competitor gap is unverified
+- Pilot price (Rs 3 to 6 lakh) and annual licence (Rs 18 to 45 lakh) are unvalidated business hypotheses
+- The agent only assists; a human bank officer makes every final decision
+
