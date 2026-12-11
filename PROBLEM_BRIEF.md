@@ -1,7 +1,7 @@
 # ResolveUPI AI: Problem Brief
 
 **Course:** Reimagining Finance with Agentic AI, Ahmedabad University (Session 02, 11 December 2026)
-**Project:** ResolveUPI AI, a UPI Dispute Resolution Agent (provisionally selected by our three-member team)
+**Project:** ResolveUPI AI, a UPI Dispute Resolution Agent (final selected project of our three-member team: Rudra Mehta, Aryan Patel and Ahmad)
 
 ## How to read this brief
 
@@ -87,7 +87,7 @@ Our intended difference is a single workflow combining multi-source investigatio
 
 - **Data:** synthetic transactions, simulated banking and switch logs, and fictional complaints only. No real customer or bank data.
 - **Architecture:** a deterministic rule engine for timelines and eligibility; an LLM-based agent to read logs, explain root cause and draft replies; a case review screen for the officer; an audit trail of every step.
-- **Why feasible for three people:** the rules are explicit and testable, synthetic scenarios can cover the main failure types, and no live NPCI or bank integration is required for the prototype.
+- **Why feasible for our three-member team:** the rules are explicit and testable, synthetic scenarios can cover the main failure types, and no live NPCI or bank integration is required for the prototype.
 - **Evaluation plan:** a labelled set of synthetic cases with known root cause; measure root-cause accuracy, correct rule application, escalation of ambiguous cases, and reviewer time. No performance figures exist yet.
 - **Risks:** realism of synthetic data; rules changing; NPCI circulars not yet read (several are scanned PDFs needing manual reading); LLM errors, handled by rules and human review.
 
@@ -105,4 +105,4 @@ Our intended difference is a single workflow combining multi-source investigatio
 - Finish manual verification of the checklist workbook, starting with the scanned NPCI circulars (IDs 51, 52, 26, 17, 54, 9, 18) and the RBI AI guidance (ID 11).
 - Confirm on the RBI and NPCI sites whether the 2019 turnaround rules are current.
 - Interview target institutions to test the pain, the buyer, the budget and the pricing hypotheses.
-- Confirm the third team member's name and role (to be recorded in README).
+- Agree each member's role (proposed split is in README.md) and plan how the three of us divide the remaining manual verification.

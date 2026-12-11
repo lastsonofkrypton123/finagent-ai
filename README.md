@@ -8,11 +8,11 @@
 
 ## Team Members
 
-Three-member team:
+Final three-member team:
 
 - **Rudra Mehta** ([lastsonofkrypton123](https://github.com/lastsonofkrypton123))
-- **Member 2** — name and GitHub handle to be added
-- **Member 3** — name and GitHub handle to be added
+- **Aryan Patel** ([aryanp8-gif](https://github.com/aryanp8-gif))
+- **Ahmad** ([ahmadm1506](https://github.com/ahmadm1506))
 
 ## Problem Statement
 
@@ -47,12 +47,12 @@ The prototype will use synthetic transaction records, simulated banking logs and
 ## Proposed Team Responsibilities
 
 - **Rudra Mehta:** Agent architecture, investigation workflow and rule engine.
-- **Member 2:** Synthetic data generation and simulated banking systems.
-- **Member 3:** User interface, testing, evaluation and response drafting.
+- **Aryan Patel:** Synthetic data generation and simulated banking systems.
+- **Ahmad:** User interface, testing, evaluation and response drafting.
 
 ## Current Status
 
-**Session 02 (11 December 2026):** ResolveUPI AI is our provisionally selected project for the three-member team.
+**Session 02 (11 December 2026):** ResolveUPI AI, the UPI Dispute Resolution Agent, is our **final selected project** for the three-member team.
 
 - Problem brief: [PROBLEM_BRIEF.md](PROBLEM_BRIEF.md) (the four faculty questions, customers, solution, feasibility, human oversight)
 - Research: [research/FINAL_VERIFIED_RESEARCH.md](research/FINAL_VERIFIED_RESEARCH.md) and [research/RESOLVEUPI_EVIDENCE_SUMMARY.md](research/RESOLVEUPI_EVIDENCE_SUMMARY.md)
@@ -64,7 +64,7 @@ The prototype will use synthetic transaction records, simulated banking logs and
 
 **Pricing:** the pilot (Rs 3 to 6 lakh) and annual licence (Rs 18 to 45 lakh) ranges in the problem brief are **unvalidated business hypotheses**.
 
-**Still open:** manual verification, interviews with target institutions, and confirming the two remaining team members' details.
+**Still open:** manual verification and interviews with target institutions.
 
 ---
 
@@ -78,8 +78,9 @@ This repository holds our team's work on applying agentic AI to finance.
 
 ## Team
 
-- [lastsonofkrypton123](https://github.com/lastsonofkrypton123)
-- Two more teammates to be added (three-member team)
+- [lastsonofkrypton123](https://github.com/lastsonofkrypton123) (Rudra Mehta)
+- [aryanp8-gif](https://github.com/aryanp8-gif) (Aryan Patel)
+- [ahmadm1506](https://github.com/ahmadm1506) (Ahmad)
 
 ## Getting started
 
