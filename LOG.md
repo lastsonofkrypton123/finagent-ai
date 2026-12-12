@@ -46,3 +46,17 @@
 - Pilot price (Rs 3 to 6 lakh) and annual licence (Rs 18 to 45 lakh) are unvalidated business hypotheses
 - The agent only assists; a human bank officer makes every final decision
 
+## Session 2, continued (12 December 2026)
+
+**Built:**
+- Finalised the three-member team (Rudra Mehta, Aryan Patel, Ahmad) in README and PROBLEM_BRIEF.md; confirmed both teammates have write access to the repository
+- Project memory and handover system: `CLAUDE.md`, `PROJECT_CONTEXT.md`, `SESSION_HANDOVER.md`
+
+**Status:**
+- Automated source verification completed; manual verification started but incomplete; TA approval of the automated approach not confirmed
+- Group Formation Sheet and PowerPoint completed; GitHub Student Developer Pack deferred; 400-word reflection pending
+
+**Decided:**
+- ResolveUPI AI confirmed as the final project
+- End every working session by updating `SESSION_HANDOVER.md` and `LOG.md`
+
